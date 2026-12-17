@@ -1,0 +1,5 @@
+// Edit these two lines before building for your iPhone.
+// DEVELOPMENT_TEAM: your Apple Team ID (Xcode > Settings > Accounts), or leave empty and pick a team in Signing & Capabilities.
+// BUNDLE_ID_PREFIX: must be unique to you, e.g. com.johnsmith
+DEVELOPMENT_TEAM =
+BUNDLE_ID_PREFIX = com.yourname
